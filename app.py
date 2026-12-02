@@ -6,3 +6,4 @@ b = 20
 
 print("Addition:", a + b)
 print("This is my GitHub practical")
+print("This change is made on github")
