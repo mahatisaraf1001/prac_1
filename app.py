@@ -5,3 +5,4 @@ a = 10
 b = 20
 
 print("Addition:", a + b)
+print("This is my GitHub practical")
